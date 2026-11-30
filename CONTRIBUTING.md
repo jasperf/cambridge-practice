@@ -16,6 +16,7 @@ cambridge-practice/
 │   │   ├── t1/                 ← Term 1: w{N}/ weekly sheets + term-level revision handouts
 │   │   ├── t2/                 ← Term 2: w{N}/ weekly sheets
 │   │   └── mocks/              ← Semester 1 assessment mock papers (English, Maths ×2, Science)
+│   ├── checkpoint/             ← Cambridge Checkpoint (May 2027) preparation sheets + hub
 │   └── reference/              ← Cross-term one-page reference sheets (index.html galleries)
 │       ├── science-formula-sheets/  ← SVG formula & key-fact sheets
 │       ├── maths-formula-sheets/    ← SVG maths formula sheets
@@ -25,7 +26,7 @@ cambridge-practice/
 └── docs/                       ← Documentation (state management, etc.)
 ```
 
-Weekly sheets are named `term{N}-week{N}-{subject}-{topic}.html`, with a matching `.md` printable beside them. The file-by-file list for each term is in its README: [s2/sem1/t1](s2/sem1/t1/README.md) · [s2/sem1/t2](s2/sem1/t2/README.md) · [s2/sem1/mocks](s2/sem1/mocks/README.md) · [science formula sheets](s2/reference/science-formula-sheets/README.md) · [maths formula sheets](s2/reference/maths-formula-sheets/README.md) · [English revision sheets](s2/reference/english-revision-sheets/README.md).
+Weekly sheets are named `term{N}-week{N}-{subject}-{topic}.html`, with a matching `.md` printable beside them. The file-by-file list for each term is in its README: [s2/sem1/t1](s2/sem1/t1/README.md) · [s2/sem1/t2](s2/sem1/t2/README.md) · [s2/sem1/mocks](s2/sem1/mocks/README.md) · [s2/checkpoint](s2/checkpoint/README.md) · [science formula sheets](s2/reference/science-formula-sheets/README.md) · [maths formula sheets](s2/reference/maths-formula-sheets/README.md) · [English revision sheets](s2/reference/english-revision-sheets/README.md).
 
 ## Printable worksheets
 

@@ -24,6 +24,7 @@ s2/                          # Secondary 2 (sem1 = terms 1+2; sem2 later)
 │   ├── t{N}/                # Term index README + term-level revision handouts
 │   │   └── w{N}/            # Weekly sheets: .html interactive + .md printable
 │   └── mocks/               # Semester 1 assessment mock papers
+├── checkpoint/              # Cambridge Checkpoint (May 2027) prep sheets + index.html hub
 └── reference/               # Cross-term one-page reference sheets
     ├── science-formula-sheets/  # SVG formula sheets, index.html gallery, README
     ├── maths-formula-sheets/    # SVG maths formula sheets, index.html gallery, README
@@ -45,6 +46,7 @@ The root `index.html` is a small landing page (level tiles plus a hand-picked "N
 | `s1/index.html` | Secondary 1: Term 4, SA2 revision, science focus drills |
 | `s2/index.html` | Secondary 2 tiles (Term 1, Term 2, Mocks) and the reference-sheet galleries |
 | `s2/sem1/t1/index.html`, `s2/sem1/t2/index.html` | Term cards, grouped by subject |
+| `s2/checkpoint/index.html` | Cambridge Checkpoint (May 2027) prep sheets, grouped by subject |
 | `s2/sem1/mocks/index.html` | Semester 1 mocks, grouped by subject (Maths, Science, English, Bahasa, Mandarin) |
 | `igcse-add-maths/index.html` | IGCSE cards |
 
