@@ -163,7 +163,7 @@ Reading Drill 1 and 2 cover: word meaning in context, reference words, colon, si
 ### Plan
 
 1. Dec: **Reading Drills 1 and 2** (done) and **Reading Drill 3** on the March gaps above, including an article writing task. Tick-box and one-word items auto-marked in HTML; sentence answers, fact file, summary and writing in the printable with a mark scheme.
-2. Dec: rewrite the writing self-check in the drills around the five-strand grid.
+2. Dec: rewrite the writing self-check in the drills around the five-strand grid. Done.
 3. Jan: sit **March Paper 1** as a timed baseline (35 + 35 minutes), mark it against the mark scheme, and use the lost marks to choose what to drill.
-4. Feb-Apr: timed writing practice (article, description, story) marked on the grid; sit the other real papers (March Paper 2, then May Papers 1 and 2) one at a time, leaving at least one for a final dress rehearsal.
+4. Jan-Apr: the **Writing Practice Pack** (done: five-strand guide, text-type guides, warm-ups, 12 prompts, marking sheet, weekly schedule ending with the four real tasks) and the **Writing Skills Drill**; and the **How to Answer Reading Questions** guide for the written reading marks. Sit the real papers one at a time (March Paper 2, then May Papers 1 and 2), leaving at least one for a final dress rehearsal.
 5. Final week: one-page English reference sheet (language techniques, punctuation purposes, grammar terms, how to quote-and-explain, the writing grid as a checklist).
