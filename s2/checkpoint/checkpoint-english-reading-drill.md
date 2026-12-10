@@ -248,11 +248,28 @@ Think about:
 
 Plan: ______________________________
 
-### Self-check
+### Self-check (the five strands the real papers are marked on)
 
+The 25 marks are split like this, so check the technical strands as carefully as the ideas.
+
+**Content and audience (5 marks)**
+- [ ] I wrote the right kind of text for the task, aimed at the reader, with a consistent viewpoint.
+- [ ] My ideas are developed with detail, not just listed.
+
+**Vocabulary (3 marks)**
+- [ ] My words suit the text type, and I chose some for mood or effect (for example a simile or personification, explained through the writing).
+
+**Structure (7 marks)**
 - [ ] I planned first: beginning, middle, ending (or a place, then details).
 - [ ] My opening grabs the reader (a sound, a question, an action or a striking image).
-- [ ] I used at least one simile or personification, and I explained it through the story rather than just naming it.
-- [ ] I mixed short and long sentences on purpose (for example, a short sentence for a surprise).
-- [ ] I used paragraphs, and each one has a clear job.
-- [ ] I checked spelling, full stops, commas and capital letters at the end.
+- [ ] Every paragraph has one clear job, and I linked each paragraph to the one before it.
+
+**Grammar and punctuation (7 marks)**
+- [ ] I mixed short, long and multi-clause sentences on purpose, and varied how they begin.
+- [ ] My verbs agree with their subjects and the tense stays consistent.
+- [ ] Commas in lists and clauses, apostrophes, and speech punctuation are correct.
+
+**Spelling (3 marks)**
+- [ ] I checked homophones and commonly confused words (their/there, allowed/aloud), suffixes and double consonants.
+
+Remember: 20 words or fewer scores 0, and under 60 words scores at most 7.
